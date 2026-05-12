@@ -223,7 +223,6 @@ export function App() {
   const [query, setQuery] = useState("");
   const [boroughs, setBoroughs] = useState<Set<string>>(new Set(["Manhattan", "Brooklyn"]));
   const [activeCategories, setActiveCategories] = useState<Set<string>>(new Set());
-  const [classFilter, setClassFilter] = useState<"all" | "strict" | "broad">("all");
   const [selectedId, setSelectedId] = useState<string | null>(null);
   const [panelOpen, setPanelOpen] = useState(false);
   const [mapReady, setMapReady] = useState(false);
@@ -250,7 +249,6 @@ export function App() {
     return (dataset?.places ?? []).filter((place) => {
       if (!boroughs.has(place.borough)) return false;
       if (!activeCategories.has(place.category)) return false;
-      if (classFilter !== "all" && place.slopClass !== classFilter) return false;
       if (!normalizedQuery) return true;
       const haystack = [place.name, place.address, place.borough, getCategory(place).label, place.sourceTerms.join(" ")]
         .filter(Boolean)
@@ -258,7 +256,7 @@ export function App() {
         .toLowerCase();
       return haystack.includes(normalizedQuery);
     });
-  }, [activeCategories, boroughs, classFilter, dataset, query]);
+  }, [activeCategories, boroughs, dataset, query]);
 
   const selectedPlace = useMemo(
     () => filteredPlaces.find((place) => place.id === selectedId) ?? dataset?.places.find((place) => place.id === selectedId) ?? null,
@@ -571,17 +569,6 @@ export function App() {
                 onClick={() => toggleSetValue(setBoroughs, boroughs, borough)}
               >
                 {borough}
-              </button>
-            ))}
-          </div>
-        </section>
-
-        <section className="filter-section">
-          <h2>Class</h2>
-          <div className="segmented">
-            {(["all", "strict", "broad"] as const).map((value) => (
-              <button className={classFilter === value ? "active" : ""} key={value} type="button" onClick={() => setClassFilter(value)}>
-                {value === "all" ? "All" : value[0].toUpperCase() + value.slice(1)}
               </button>
             ))}
           </div>
