@@ -1,0 +1,1394 @@
+[
+  {
+    "term": "CAVA",
+    "textQuery": "CAVA Manhattan NY",
+    "category": "mediterranean_bowl",
+    "slopClass": "strict",
+    "boroughHint": "Manhattan",
+    "maxPages": 3
+  },
+  {
+    "term": "CAVA",
+    "textQuery": "CAVA Brooklyn NY",
+    "category": "mediterranean_bowl",
+    "slopClass": "strict",
+    "boroughHint": "Brooklyn",
+    "maxPages": 3
+  },
+  {
+    "term": "Chipotle",
+    "textQuery": "Chipotle Manhattan NY",
+    "category": "mexican_bowl",
+    "slopClass": "strict",
+    "boroughHint": "Manhattan",
+    "maxPages": 3
+  },
+  {
+    "term": "Chipotle",
+    "textQuery": "Chipotle Brooklyn NY",
+    "category": "mexican_bowl",
+    "slopClass": "strict",
+    "boroughHint": "Brooklyn",
+    "maxPages": 3
+  },
+  {
+    "term": "Sweetgreen",
+    "textQuery": "Sweetgreen Manhattan NY",
+    "category": "salad_grain_bowl",
+    "slopClass": "strict",
+    "boroughHint": "Manhattan",
+    "maxPages": 3
+  },
+  {
+    "term": "Sweetgreen",
+    "textQuery": "Sweetgreen Brooklyn NY",
+    "category": "salad_grain_bowl",
+    "slopClass": "strict",
+    "boroughHint": "Brooklyn",
+    "maxPages": 3
+  },
+  {
+    "term": "Chopt",
+    "textQuery": "Chopt Manhattan NY",
+    "category": "salad_grain_bowl",
+    "slopClass": "strict",
+    "boroughHint": "Manhattan",
+    "maxPages": 3
+  },
+  {
+    "term": "Chopt",
+    "textQuery": "Chopt Brooklyn NY",
+    "category": "salad_grain_bowl",
+    "slopClass": "strict",
+    "boroughHint": "Brooklyn",
+    "maxPages": 3
+  },
+  {
+    "term": "Just Salad",
+    "textQuery": "Just Salad Manhattan NY",
+    "category": "salad_grain_bowl",
+    "slopClass": "strict",
+    "boroughHint": "Manhattan",
+    "maxPages": 3
+  },
+  {
+    "term": "Just Salad",
+    "textQuery": "Just Salad Brooklyn NY",
+    "category": "salad_grain_bowl",
+    "slopClass": "strict",
+    "boroughHint": "Brooklyn",
+    "maxPages": 3
+  },
+  {
+    "term": "NAYA",
+    "textQuery": "NAYA Manhattan NY",
+    "category": "middle_eastern_bowl",
+    "slopClass": "strict",
+    "boroughHint": "Manhattan",
+    "maxPages": 3
+  },
+  {
+    "term": "NAYA",
+    "textQuery": "NAYA Brooklyn NY",
+    "category": "middle_eastern_bowl",
+    "slopClass": "strict",
+    "boroughHint": "Brooklyn",
+    "maxPages": 3
+  },
+  {
+    "term": "Dig",
+    "textQuery": "Dig Manhattan NY",
+    "category": "american_market_bowl",
+    "slopClass": "strict",
+    "boroughHint": "Manhattan",
+    "maxPages": 3
+  },
+  {
+    "term": "Dig",
+    "textQuery": "Dig Brooklyn NY",
+    "category": "american_market_bowl",
+    "slopClass": "strict",
+    "boroughHint": "Brooklyn",
+    "maxPages": 3
+  },
+  {
+    "term": "INDAY",
+    "textQuery": "INDAY Manhattan NY",
+    "category": "indian_bowl",
+    "slopClass": "strict",
+    "boroughHint": "Manhattan",
+    "maxPages": 3
+  },
+  {
+    "term": "INDAY",
+    "textQuery": "INDAY Brooklyn NY",
+    "category": "indian_bowl",
+    "slopClass": "strict",
+    "boroughHint": "Brooklyn",
+    "maxPages": 3
+  },
+  {
+    "term": "THISBOWL",
+    "textQuery": "THISBOWL Manhattan NY",
+    "category": "global_bowl",
+    "slopClass": "strict",
+    "boroughHint": "Manhattan",
+    "maxPages": 3
+  },
+  {
+    "term": "THISBOWL",
+    "textQuery": "THISBOWL Brooklyn NY",
+    "category": "global_bowl",
+    "slopClass": "strict",
+    "boroughHint": "Brooklyn",
+    "maxPages": 3
+  },
+  {
+    "term": "Pokeworks",
+    "textQuery": "Pokeworks Manhattan NY",
+    "category": "poke_bowl",
+    "slopClass": "strict",
+    "boroughHint": "Manhattan",
+    "maxPages": 3
+  },
+  {
+    "term": "Pokeworks",
+    "textQuery": "Pokeworks Brooklyn NY",
+    "category": "poke_bowl",
+    "slopClass": "strict",
+    "boroughHint": "Brooklyn",
+    "maxPages": 3
+  },
+  {
+    "term": "Playa Bowls",
+    "textQuery": "Playa Bowls Manhattan NY",
+    "category": "acai_bowl",
+    "slopClass": "strict",
+    "boroughHint": "Manhattan",
+    "maxPages": 3
+  },
+  {
+    "term": "Playa Bowls",
+    "textQuery": "Playa Bowls Brooklyn NY",
+    "category": "acai_bowl",
+    "slopClass": "strict",
+    "boroughHint": "Brooklyn",
+    "maxPages": 3
+  },
+  {
+    "term": "QDOBA",
+    "textQuery": "QDOBA Manhattan NY",
+    "category": "mexican_bowl",
+    "slopClass": "strict",
+    "boroughHint": "Manhattan",
+    "maxPages": 3
+  },
+  {
+    "term": "QDOBA",
+    "textQuery": "QDOBA Brooklyn NY",
+    "category": "mexican_bowl",
+    "slopClass": "strict",
+    "boroughHint": "Brooklyn",
+    "maxPages": 3
+  },
+  {
+    "term": "Dos Toros",
+    "textQuery": "Dos Toros Manhattan NY",
+    "category": "mexican_bowl",
+    "slopClass": "strict",
+    "boroughHint": "Manhattan",
+    "maxPages": 3
+  },
+  {
+    "term": "Dos Toros",
+    "textQuery": "Dos Toros Brooklyn NY",
+    "category": "mexican_bowl",
+    "slopClass": "strict",
+    "boroughHint": "Brooklyn",
+    "maxPages": 3
+  },
+  {
+    "term": "honeygrow",
+    "textQuery": "honeygrow Manhattan NY",
+    "category": "stir_fry_bowl",
+    "slopClass": "strict",
+    "boroughHint": "Manhattan",
+    "maxPages": 3
+  },
+  {
+    "term": "honeygrow",
+    "textQuery": "honeygrow Brooklyn NY",
+    "category": "stir_fry_bowl",
+    "slopClass": "strict",
+    "boroughHint": "Brooklyn",
+    "maxPages": 3
+  },
+  {
+    "term": "The Little Beet",
+    "textQuery": "The Little Beet Manhattan NY",
+    "category": "salad_grain_bowl",
+    "slopClass": "strict",
+    "boroughHint": "Manhattan",
+    "maxPages": 3
+  },
+  {
+    "term": "The Little Beet",
+    "textQuery": "The Little Beet Brooklyn NY",
+    "category": "salad_grain_bowl",
+    "slopClass": "strict",
+    "boroughHint": "Brooklyn",
+    "maxPages": 3
+  },
+  {
+    "term": "Fields Good Chicken",
+    "textQuery": "Fields Good Chicken Manhattan NY",
+    "category": "chicken_bowl",
+    "slopClass": "strict",
+    "boroughHint": "Manhattan",
+    "maxPages": 3
+  },
+  {
+    "term": "Fields Good Chicken",
+    "textQuery": "Fields Good Chicken Brooklyn NY",
+    "category": "chicken_bowl",
+    "slopClass": "strict",
+    "boroughHint": "Brooklyn",
+    "maxPages": 3
+  },
+  {
+    "term": "fresh&co",
+    "textQuery": "fresh&co Manhattan NY",
+    "category": "salad_grain_bowl",
+    "slopClass": "strict",
+    "boroughHint": "Manhattan",
+    "maxPages": 3
+  },
+  {
+    "term": "fresh&co",
+    "textQuery": "fresh&co Brooklyn NY",
+    "category": "salad_grain_bowl",
+    "slopClass": "strict",
+    "boroughHint": "Brooklyn",
+    "maxPages": 3
+  },
+  {
+    "term": "Taim",
+    "textQuery": "Taim Manhattan NY",
+    "category": "mediterranean_bowl",
+    "slopClass": "strict",
+    "boroughHint": "Manhattan",
+    "maxPages": 3
+  },
+  {
+    "term": "Taim",
+    "textQuery": "Taim Brooklyn NY",
+    "category": "mediterranean_bowl",
+    "slopClass": "strict",
+    "boroughHint": "Brooklyn",
+    "maxPages": 3
+  },
+  {
+    "term": "The Halal Guys",
+    "textQuery": "The Halal Guys Manhattan NY",
+    "category": "halal_over_rice",
+    "slopClass": "strict",
+    "boroughHint": "Manhattan",
+    "maxPages": 3
+  },
+  {
+    "term": "The Halal Guys",
+    "textQuery": "The Halal Guys Brooklyn NY",
+    "category": "halal_over_rice",
+    "slopClass": "strict",
+    "boroughHint": "Brooklyn",
+    "maxPages": 3
+  },
+  {
+    "term": "Mulberry & Vine",
+    "textQuery": "Mulberry & Vine Manhattan NY",
+    "category": "american_market_bowl",
+    "slopClass": "strict",
+    "boroughHint": "Manhattan",
+    "maxPages": 3
+  },
+  {
+    "term": "Mulberry & Vine",
+    "textQuery": "Mulberry & Vine Brooklyn NY",
+    "category": "american_market_bowl",
+    "slopClass": "strict",
+    "boroughHint": "Brooklyn",
+    "maxPages": 3
+  },
+  {
+    "term": "Oxido",
+    "textQuery": "Oxido Manhattan NY",
+    "category": "mexican_bowl",
+    "slopClass": "strict",
+    "boroughHint": "Manhattan",
+    "maxPages": 3
+  },
+  {
+    "term": "Oxido",
+    "textQuery": "Oxido Brooklyn NY",
+    "category": "mexican_bowl",
+    "slopClass": "strict",
+    "boroughHint": "Brooklyn",
+    "maxPages": 3
+  },
+  {
+    "term": "Chikarashi",
+    "textQuery": "Chikarashi Manhattan NY",
+    "category": "poke_bowl",
+    "slopClass": "strict",
+    "boroughHint": "Manhattan",
+    "maxPages": 3
+  },
+  {
+    "term": "Chikarashi",
+    "textQuery": "Chikarashi Brooklyn NY",
+    "category": "poke_bowl",
+    "slopClass": "strict",
+    "boroughHint": "Brooklyn",
+    "maxPages": 3
+  },
+  {
+    "term": "Hanu Poke",
+    "textQuery": "Hanu Poke Manhattan NY",
+    "category": "poke_bowl",
+    "slopClass": "strict",
+    "boroughHint": "Manhattan",
+    "maxPages": 3
+  },
+  {
+    "term": "Hanu Poke",
+    "textQuery": "Hanu Poke Brooklyn NY",
+    "category": "poke_bowl",
+    "slopClass": "strict",
+    "boroughHint": "Brooklyn",
+    "maxPages": 3
+  },
+  {
+    "term": "Sweetcatch Poke",
+    "textQuery": "Sweetcatch Poke Manhattan NY",
+    "category": "poke_bowl",
+    "slopClass": "strict",
+    "boroughHint": "Manhattan",
+    "maxPages": 3
+  },
+  {
+    "term": "Sweetcatch Poke",
+    "textQuery": "Sweetcatch Poke Brooklyn NY",
+    "category": "poke_bowl",
+    "slopClass": "strict",
+    "boroughHint": "Brooklyn",
+    "maxPages": 3
+  },
+  {
+    "term": "Poke Bowl NY",
+    "textQuery": "Poke Bowl NY Manhattan NY",
+    "category": "poke_bowl",
+    "slopClass": "strict",
+    "boroughHint": "Manhattan",
+    "maxPages": 3
+  },
+  {
+    "term": "Poke Bowl NY",
+    "textQuery": "Poke Bowl NY Brooklyn NY",
+    "category": "poke_bowl",
+    "slopClass": "strict",
+    "boroughHint": "Brooklyn",
+    "maxPages": 3
+  },
+  {
+    "term": "Whole Foods Market",
+    "textQuery": "Whole Foods Market Manhattan NY",
+    "category": "hot_bar",
+    "slopClass": "broad",
+    "boroughHint": "Manhattan",
+    "maxPages": 3
+  },
+  {
+    "term": "Whole Foods Market",
+    "textQuery": "Whole Foods Market Brooklyn NY",
+    "category": "hot_bar",
+    "slopClass": "broad",
+    "boroughHint": "Brooklyn",
+    "maxPages": 3
+  },
+  {
+    "term": "Bibibop Asian Grill",
+    "textQuery": "Bibibop Asian Grill Manhattan NY",
+    "category": "korean_bowl",
+    "slopClass": "strict",
+    "boroughHint": "Manhattan",
+    "maxPages": 3
+  },
+  {
+    "term": "Bibibop Asian Grill",
+    "textQuery": "Bibibop Asian Grill Brooklyn NY",
+    "category": "korean_bowl",
+    "slopClass": "strict",
+    "boroughHint": "Brooklyn",
+    "maxPages": 3
+  },
+  {
+    "term": "moonbowls",
+    "textQuery": "moonbowls Manhattan NY",
+    "category": "korean_bowl",
+    "slopClass": "strict",
+    "boroughHint": "Manhattan",
+    "maxPages": 3
+  },
+  {
+    "term": "moonbowls",
+    "textQuery": "moonbowls Brooklyn NY",
+    "category": "korean_bowl",
+    "slopClass": "strict",
+    "boroughHint": "Brooklyn",
+    "maxPages": 3
+  },
+  {
+    "term": "Baya Bar",
+    "textQuery": "Baya Bar Manhattan NY",
+    "category": "acai_bowl",
+    "slopClass": "strict",
+    "boroughHint": "Manhattan",
+    "maxPages": 3
+  },
+  {
+    "term": "Baya Bar",
+    "textQuery": "Baya Bar Brooklyn NY",
+    "category": "acai_bowl",
+    "slopClass": "strict",
+    "boroughHint": "Brooklyn",
+    "maxPages": 3
+  },
+  {
+    "term": "Glaze Teriyaki",
+    "textQuery": "Glaze Teriyaki Manhattan NY",
+    "category": "rice_bowl",
+    "slopClass": "strict",
+    "boroughHint": "Manhattan",
+    "maxPages": 3
+  },
+  {
+    "term": "Glaze Teriyaki",
+    "textQuery": "Glaze Teriyaki Brooklyn NY",
+    "category": "rice_bowl",
+    "slopClass": "strict",
+    "boroughHint": "Brooklyn",
+    "maxPages": 3
+  },
+  {
+    "term": "JoJu",
+    "textQuery": "JoJu Manhattan NY",
+    "category": "rice_bowl",
+    "slopClass": "strict",
+    "boroughHint": "Manhattan",
+    "maxPages": 3
+  },
+  {
+    "term": "JoJu",
+    "textQuery": "JoJu Brooklyn NY",
+    "category": "rice_bowl",
+    "slopClass": "strict",
+    "boroughHint": "Brooklyn",
+    "maxPages": 3
+  },
+  {
+    "term": "Taco Mahal",
+    "textQuery": "Taco Mahal Manhattan NY",
+    "category": "indian_bowl",
+    "slopClass": "strict",
+    "boroughHint": "Manhattan",
+    "maxPages": 3
+  },
+  {
+    "term": "Taco Mahal",
+    "textQuery": "Taco Mahal Brooklyn NY",
+    "category": "indian_bowl",
+    "slopClass": "strict",
+    "boroughHint": "Brooklyn",
+    "maxPages": 3
+  },
+  {
+    "term": "Pura Vida",
+    "textQuery": "Pura Vida Manhattan NY",
+    "category": "salad_grain_bowl",
+    "slopClass": "strict",
+    "boroughHint": "Manhattan",
+    "maxPages": 3
+  },
+  {
+    "term": "Pura Vida",
+    "textQuery": "Pura Vida Brooklyn NY",
+    "category": "salad_grain_bowl",
+    "slopClass": "strict",
+    "boroughHint": "Brooklyn",
+    "maxPages": 3
+  },
+  {
+    "term": "Le Botaniste",
+    "textQuery": "Le Botaniste Manhattan NY",
+    "category": "grain_bowl",
+    "slopClass": "strict",
+    "boroughHint": "Manhattan",
+    "maxPages": 3
+  },
+  {
+    "term": "Le Botaniste",
+    "textQuery": "Le Botaniste Brooklyn NY",
+    "category": "grain_bowl",
+    "slopClass": "strict",
+    "boroughHint": "Brooklyn",
+    "maxPages": 3
+  },
+  {
+    "term": "Hummus & Pita Co",
+    "textQuery": "Hummus & Pita Co Manhattan NY",
+    "category": "middle_eastern_bowl",
+    "slopClass": "strict",
+    "boroughHint": "Manhattan",
+    "maxPages": 3
+  },
+  {
+    "term": "Hummus & Pita Co",
+    "textQuery": "Hummus & Pita Co Brooklyn NY",
+    "category": "middle_eastern_bowl",
+    "slopClass": "strict",
+    "boroughHint": "Brooklyn",
+    "maxPages": 3
+  },
+  {
+    "term": "Mamoun's Falafel",
+    "textQuery": "Mamoun's Falafel Manhattan NY",
+    "category": "middle_eastern_bowl",
+    "slopClass": "strict",
+    "boroughHint": "Manhattan",
+    "maxPages": 3
+  },
+  {
+    "term": "Mamoun's Falafel",
+    "textQuery": "Mamoun's Falafel Brooklyn NY",
+    "category": "middle_eastern_bowl",
+    "slopClass": "strict",
+    "boroughHint": "Brooklyn",
+    "maxPages": 3
+  },
+  {
+    "term": "Wonder",
+    "textQuery": "Wonder Manhattan NY",
+    "category": "global_bowl",
+    "slopClass": "broad",
+    "boroughHint": "Manhattan",
+    "maxPages": 3
+  },
+  {
+    "term": "Wonder",
+    "textQuery": "Wonder Brooklyn NY",
+    "category": "global_bowl",
+    "slopClass": "broad",
+    "boroughHint": "Brooklyn",
+    "maxPages": 3
+  },
+  {
+    "term": "Dill & Parsley",
+    "textQuery": "Dill & Parsley Manhattan NY",
+    "category": "mediterranean_bowl",
+    "slopClass": "strict",
+    "boroughHint": "Manhattan",
+    "maxPages": 3
+  },
+  {
+    "term": "Dill & Parsley",
+    "textQuery": "Dill & Parsley Brooklyn NY",
+    "category": "mediterranean_bowl",
+    "slopClass": "strict",
+    "boroughHint": "Brooklyn",
+    "maxPages": 3
+  },
+  {
+    "term": "Springbone Kitchen",
+    "textQuery": "Springbone Kitchen Manhattan NY",
+    "category": "grain_bowl",
+    "slopClass": "strict",
+    "boroughHint": "Manhattan",
+    "maxPages": 3
+  },
+  {
+    "term": "Springbone Kitchen",
+    "textQuery": "Springbone Kitchen Brooklyn NY",
+    "category": "grain_bowl",
+    "slopClass": "strict",
+    "boroughHint": "Brooklyn",
+    "maxPages": 3
+  },
+  {
+    "term": "Westville",
+    "textQuery": "Westville Manhattan NY",
+    "category": "american_market_bowl",
+    "slopClass": "broad",
+    "boroughHint": "Manhattan",
+    "maxPages": 3
+  },
+  {
+    "term": "Westville",
+    "textQuery": "Westville Brooklyn NY",
+    "category": "american_market_bowl",
+    "slopClass": "broad",
+    "boroughHint": "Brooklyn",
+    "maxPages": 3
+  },
+  {
+    "term": "Mighty Quinn's Barbeque",
+    "textQuery": "Mighty Quinn's Barbeque Manhattan NY",
+    "category": "rice_bowl",
+    "slopClass": "broad",
+    "boroughHint": "Manhattan",
+    "maxPages": 3
+  },
+  {
+    "term": "Mighty Quinn's Barbeque",
+    "textQuery": "Mighty Quinn's Barbeque Brooklyn NY",
+    "category": "rice_bowl",
+    "slopClass": "broad",
+    "boroughHint": "Brooklyn",
+    "maxPages": 3
+  },
+  {
+    "term": "Teriyaki One",
+    "textQuery": "Teriyaki One Manhattan NY",
+    "category": "rice_bowl",
+    "slopClass": "broad",
+    "boroughHint": "Manhattan",
+    "maxPages": 3
+  },
+  {
+    "term": "Teriyaki One",
+    "textQuery": "Teriyaki One Brooklyn NY",
+    "category": "rice_bowl",
+    "slopClass": "broad",
+    "boroughHint": "Brooklyn",
+    "maxPages": 3
+  },
+  {
+    "term": "Kobeyaki",
+    "textQuery": "Kobeyaki Manhattan NY",
+    "category": "rice_bowl",
+    "slopClass": "strict",
+    "boroughHint": "Manhattan",
+    "maxPages": 3
+  },
+  {
+    "term": "Kobeyaki",
+    "textQuery": "Kobeyaki Brooklyn NY",
+    "category": "rice_bowl",
+    "slopClass": "strict",
+    "boroughHint": "Brooklyn",
+    "maxPages": 3
+  },
+  {
+    "term": "Kati Shop",
+    "textQuery": "Kati Shop Manhattan NY",
+    "category": "indian_bowl",
+    "slopClass": "strict",
+    "boroughHint": "Manhattan",
+    "maxPages": 3
+  },
+  {
+    "term": "Kati Shop",
+    "textQuery": "Kati Shop Brooklyn NY",
+    "category": "indian_bowl",
+    "slopClass": "strict",
+    "boroughHint": "Brooklyn",
+    "maxPages": 3
+  },
+  {
+    "term": "Ambo",
+    "textQuery": "Ambo Manhattan NY",
+    "category": "indian_bowl",
+    "slopClass": "strict",
+    "boroughHint": "Manhattan",
+    "maxPages": 3
+  },
+  {
+    "term": "Ambo",
+    "textQuery": "Ambo Brooklyn NY",
+    "category": "indian_bowl",
+    "slopClass": "strict",
+    "boroughHint": "Brooklyn",
+    "maxPages": 3
+  },
+  {
+    "term": "Nish Nush",
+    "textQuery": "Nish Nush Manhattan NY",
+    "category": "middle_eastern_bowl",
+    "slopClass": "strict",
+    "boroughHint": "Manhattan",
+    "maxPages": 3
+  },
+  {
+    "term": "Nish Nush",
+    "textQuery": "Nish Nush Brooklyn NY",
+    "category": "middle_eastern_bowl",
+    "slopClass": "strict",
+    "boroughHint": "Brooklyn",
+    "maxPages": 3
+  },
+  {
+    "term": "Beyond Sushi",
+    "textQuery": "Beyond Sushi Manhattan NY",
+    "category": "grain_bowl",
+    "slopClass": "strict",
+    "boroughHint": "Manhattan",
+    "maxPages": 3
+  },
+  {
+    "term": "Beyond Sushi",
+    "textQuery": "Beyond Sushi Brooklyn NY",
+    "category": "grain_bowl",
+    "slopClass": "strict",
+    "boroughHint": "Brooklyn",
+    "maxPages": 3
+  },
+  {
+    "term": "Beatnic",
+    "textQuery": "Beatnic Manhattan NY",
+    "category": "salad_grain_bowl",
+    "slopClass": "broad",
+    "boroughHint": "Manhattan",
+    "maxPages": 3
+  },
+  {
+    "term": "Beatnic",
+    "textQuery": "Beatnic Brooklyn NY",
+    "category": "salad_grain_bowl",
+    "slopClass": "broad",
+    "boroughHint": "Brooklyn",
+    "maxPages": 3
+  },
+  {
+    "term": "By Chloe",
+    "textQuery": "By Chloe Manhattan NY",
+    "category": "salad_grain_bowl",
+    "slopClass": "broad",
+    "boroughHint": "Manhattan",
+    "maxPages": 3
+  },
+  {
+    "term": "By Chloe",
+    "textQuery": "By Chloe Brooklyn NY",
+    "category": "salad_grain_bowl",
+    "slopClass": "broad",
+    "boroughHint": "Brooklyn",
+    "maxPages": 3
+  },
+  {
+    "term": "Lenwich",
+    "textQuery": "Lenwich Manhattan NY",
+    "category": "salad_grain_bowl",
+    "slopClass": "broad",
+    "boroughHint": "Manhattan",
+    "maxPages": 3
+  },
+  {
+    "term": "Lenwich",
+    "textQuery": "Lenwich Brooklyn NY",
+    "category": "salad_grain_bowl",
+    "slopClass": "broad",
+    "boroughHint": "Brooklyn",
+    "maxPages": 3
+  },
+  {
+    "term": "Essen Fast Slow Food",
+    "textQuery": "Essen Fast Slow Food Manhattan NY",
+    "category": "hot_bar",
+    "slopClass": "strict",
+    "boroughHint": "Manhattan",
+    "maxPages": 3
+  },
+  {
+    "term": "Essen Fast Slow Food",
+    "textQuery": "Essen Fast Slow Food Brooklyn NY",
+    "category": "hot_bar",
+    "slopClass": "strict",
+    "boroughHint": "Brooklyn",
+    "maxPages": 3
+  },
+  {
+    "term": "poke bowl",
+    "textQuery": "poke bowl Manhattan NY",
+    "category": "poke_bowl",
+    "slopClass": "broad",
+    "boroughHint": "Manhattan",
+    "maxPages": 2
+  },
+  {
+    "term": "poke bowl",
+    "textQuery": "poke bowl Brooklyn NY",
+    "category": "poke_bowl",
+    "slopClass": "broad",
+    "boroughHint": "Brooklyn",
+    "maxPages": 2
+  },
+  {
+    "term": "halal cart",
+    "textQuery": "halal cart Manhattan NY",
+    "category": "halal_over_rice",
+    "slopClass": "broad",
+    "boroughHint": "Manhattan",
+    "maxPages": 2
+  },
+  {
+    "term": "halal cart",
+    "textQuery": "halal cart Brooklyn NY",
+    "category": "halal_over_rice",
+    "slopClass": "broad",
+    "boroughHint": "Brooklyn",
+    "maxPages": 2
+  },
+  {
+    "term": "halal food truck",
+    "textQuery": "halal food truck Manhattan NY",
+    "category": "halal_over_rice",
+    "slopClass": "broad",
+    "boroughHint": "Manhattan",
+    "maxPages": 2
+  },
+  {
+    "term": "halal food truck",
+    "textQuery": "halal food truck Brooklyn NY",
+    "category": "halal_over_rice",
+    "slopClass": "broad",
+    "boroughHint": "Brooklyn",
+    "maxPages": 2
+  },
+  {
+    "term": "rice bowl",
+    "textQuery": "rice bowl Manhattan NY",
+    "category": "rice_bowl",
+    "slopClass": "broad",
+    "boroughHint": "Manhattan",
+    "maxPages": 2
+  },
+  {
+    "term": "rice bowl",
+    "textQuery": "rice bowl Brooklyn NY",
+    "category": "rice_bowl",
+    "slopClass": "broad",
+    "boroughHint": "Brooklyn",
+    "maxPages": 2
+  },
+  {
+    "term": "grain bowl",
+    "textQuery": "grain bowl Manhattan NY",
+    "category": "grain_bowl",
+    "slopClass": "broad",
+    "boroughHint": "Manhattan",
+    "maxPages": 2
+  },
+  {
+    "term": "grain bowl",
+    "textQuery": "grain bowl Brooklyn NY",
+    "category": "grain_bowl",
+    "slopClass": "broad",
+    "boroughHint": "Brooklyn",
+    "maxPages": 2
+  },
+  {
+    "term": "salad bowl",
+    "textQuery": "salad bowl Manhattan NY",
+    "category": "salad_grain_bowl",
+    "slopClass": "broad",
+    "boroughHint": "Manhattan",
+    "maxPages": 2
+  },
+  {
+    "term": "salad bowl",
+    "textQuery": "salad bowl Brooklyn NY",
+    "category": "salad_grain_bowl",
+    "slopClass": "broad",
+    "boroughHint": "Brooklyn",
+    "maxPages": 2
+  },
+  {
+    "term": "acai bowl",
+    "textQuery": "acai bowl Manhattan NY",
+    "category": "acai_bowl",
+    "slopClass": "broad",
+    "boroughHint": "Manhattan",
+    "maxPages": 2
+  },
+  {
+    "term": "acai bowl",
+    "textQuery": "acai bowl Brooklyn NY",
+    "category": "acai_bowl",
+    "slopClass": "broad",
+    "boroughHint": "Brooklyn",
+    "maxPages": 2
+  },
+  {
+    "term": "Mediterranean bowl",
+    "textQuery": "Mediterranean bowl Manhattan NY",
+    "category": "mediterranean_bowl",
+    "slopClass": "broad",
+    "boroughHint": "Manhattan",
+    "maxPages": 2
+  },
+  {
+    "term": "Mediterranean bowl",
+    "textQuery": "Mediterranean bowl Brooklyn NY",
+    "category": "mediterranean_bowl",
+    "slopClass": "broad",
+    "boroughHint": "Brooklyn",
+    "maxPages": 2
+  },
+  {
+    "term": "Korean bowl",
+    "textQuery": "Korean bowl Manhattan NY",
+    "category": "korean_bowl",
+    "slopClass": "broad",
+    "boroughHint": "Manhattan",
+    "maxPages": 2
+  },
+  {
+    "term": "Korean bowl",
+    "textQuery": "Korean bowl Brooklyn NY",
+    "category": "korean_bowl",
+    "slopClass": "broad",
+    "boroughHint": "Brooklyn",
+    "maxPages": 2
+  },
+  {
+    "term": "bibimbap bowl",
+    "textQuery": "bibimbap bowl Manhattan NY",
+    "category": "korean_bowl",
+    "slopClass": "broad",
+    "boroughHint": "Manhattan",
+    "maxPages": 2
+  },
+  {
+    "term": "bibimbap bowl",
+    "textQuery": "bibimbap bowl Brooklyn NY",
+    "category": "korean_bowl",
+    "slopClass": "broad",
+    "boroughHint": "Brooklyn",
+    "maxPages": 2
+  },
+  {
+    "term": "Indian bowl",
+    "textQuery": "Indian bowl Manhattan NY",
+    "category": "indian_bowl",
+    "slopClass": "broad",
+    "boroughHint": "Manhattan",
+    "maxPages": 2
+  },
+  {
+    "term": "Indian bowl",
+    "textQuery": "Indian bowl Brooklyn NY",
+    "category": "indian_bowl",
+    "slopClass": "broad",
+    "boroughHint": "Brooklyn",
+    "maxPages": 2
+  },
+  {
+    "term": "hot bar deli",
+    "textQuery": "hot bar deli Manhattan NY",
+    "category": "hot_bar",
+    "slopClass": "broad",
+    "boroughHint": "Manhattan",
+    "maxPages": 2
+  },
+  {
+    "term": "hot bar deli",
+    "textQuery": "hot bar deli Brooklyn NY",
+    "category": "hot_bar",
+    "slopClass": "broad",
+    "boroughHint": "Brooklyn",
+    "maxPages": 2
+  },
+  {
+    "term": "prepared foods hot bar",
+    "textQuery": "prepared foods hot bar Manhattan NY",
+    "category": "hot_bar",
+    "slopClass": "broad",
+    "boroughHint": "Manhattan",
+    "maxPages": 2
+  },
+  {
+    "term": "prepared foods hot bar",
+    "textQuery": "prepared foods hot bar Brooklyn NY",
+    "category": "hot_bar",
+    "slopClass": "broad",
+    "boroughHint": "Brooklyn",
+    "maxPages": 2
+  },
+  {
+    "term": "bodega hot food",
+    "textQuery": "bodega hot food Manhattan NY",
+    "category": "bodega_hot_bar",
+    "slopClass": "broad",
+    "boroughHint": "Manhattan",
+    "maxPages": 2
+  },
+  {
+    "term": "bodega hot food",
+    "textQuery": "bodega hot food Brooklyn NY",
+    "category": "bodega_hot_bar",
+    "slopClass": "broad",
+    "boroughHint": "Brooklyn",
+    "maxPages": 2
+  },
+  {
+    "term": "build your own bowl",
+    "textQuery": "build your own bowl Manhattan NY",
+    "category": "global_bowl",
+    "slopClass": "broad",
+    "boroughHint": "Manhattan",
+    "maxPages": 2
+  },
+  {
+    "term": "build your own bowl",
+    "textQuery": "build your own bowl Brooklyn NY",
+    "category": "global_bowl",
+    "slopClass": "broad",
+    "boroughHint": "Brooklyn",
+    "maxPages": 2
+  },
+  {
+    "term": "healthy bowls",
+    "textQuery": "healthy bowls Manhattan NY",
+    "category": "grain_bowl",
+    "slopClass": "broad",
+    "boroughHint": "Manhattan",
+    "maxPages": 2
+  },
+  {
+    "term": "healthy bowls",
+    "textQuery": "healthy bowls Brooklyn NY",
+    "category": "grain_bowl",
+    "slopClass": "broad",
+    "boroughHint": "Brooklyn",
+    "maxPages": 2
+  },
+  {
+    "term": "lunch bowls",
+    "textQuery": "lunch bowls Manhattan NY",
+    "category": "global_bowl",
+    "slopClass": "broad",
+    "boroughHint": "Manhattan",
+    "maxPages": 2
+  },
+  {
+    "term": "lunch bowls",
+    "textQuery": "lunch bowls Brooklyn NY",
+    "category": "global_bowl",
+    "slopClass": "broad",
+    "boroughHint": "Brooklyn",
+    "maxPages": 2
+  },
+  {
+    "term": "teriyaki bowl",
+    "textQuery": "teriyaki bowl Manhattan NY",
+    "category": "rice_bowl",
+    "slopClass": "broad",
+    "boroughHint": "Manhattan",
+    "maxPages": 2
+  },
+  {
+    "term": "teriyaki bowl",
+    "textQuery": "teriyaki bowl Brooklyn NY",
+    "category": "rice_bowl",
+    "slopClass": "broad",
+    "boroughHint": "Brooklyn",
+    "maxPages": 2
+  },
+  {
+    "term": "falafel bowl",
+    "textQuery": "falafel bowl Manhattan NY",
+    "category": "middle_eastern_bowl",
+    "slopClass": "broad",
+    "boroughHint": "Manhattan",
+    "maxPages": 2
+  },
+  {
+    "term": "falafel bowl",
+    "textQuery": "falafel bowl Brooklyn NY",
+    "category": "middle_eastern_bowl",
+    "slopClass": "broad",
+    "boroughHint": "Brooklyn",
+    "maxPages": 2
+  },
+  {
+    "term": "shawarma bowl",
+    "textQuery": "shawarma bowl Manhattan NY",
+    "category": "middle_eastern_bowl",
+    "slopClass": "broad",
+    "boroughHint": "Manhattan",
+    "maxPages": 2
+  },
+  {
+    "term": "shawarma bowl",
+    "textQuery": "shawarma bowl Brooklyn NY",
+    "category": "middle_eastern_bowl",
+    "slopClass": "broad",
+    "boroughHint": "Brooklyn",
+    "maxPages": 2
+  },
+  {
+    "term": "curry bowl",
+    "textQuery": "curry bowl Manhattan NY",
+    "category": "indian_bowl",
+    "slopClass": "broad",
+    "boroughHint": "Manhattan",
+    "maxPages": 2
+  },
+  {
+    "term": "curry bowl",
+    "textQuery": "curry bowl Brooklyn NY",
+    "category": "indian_bowl",
+    "slopClass": "broad",
+    "boroughHint": "Brooklyn",
+    "maxPages": 2
+  },
+  {
+    "term": "burrito bowl",
+    "textQuery": "burrito bowl Manhattan NY",
+    "category": "mexican_bowl",
+    "slopClass": "broad",
+    "boroughHint": "Manhattan",
+    "maxPages": 2
+  },
+  {
+    "term": "burrito bowl",
+    "textQuery": "burrito bowl Brooklyn NY",
+    "category": "mexican_bowl",
+    "slopClass": "broad",
+    "boroughHint": "Brooklyn",
+    "maxPages": 2
+  },
+  {
+    "term": "deli buffet",
+    "textQuery": "deli buffet Manhattan NY",
+    "category": "hot_bar",
+    "slopClass": "broad",
+    "boroughHint": "Manhattan",
+    "maxPages": 2
+  },
+  {
+    "term": "deli buffet",
+    "textQuery": "deli buffet Brooklyn NY",
+    "category": "hot_bar",
+    "slopClass": "broad",
+    "boroughHint": "Brooklyn",
+    "maxPages": 2
+  },
+  {
+    "term": "gourmet deli hot food",
+    "textQuery": "gourmet deli hot food Manhattan NY",
+    "category": "bodega_hot_bar",
+    "slopClass": "broad",
+    "boroughHint": "Manhattan",
+    "maxPages": 2
+  },
+  {
+    "term": "gourmet deli hot food",
+    "textQuery": "gourmet deli hot food Brooklyn NY",
+    "category": "bodega_hot_bar",
+    "slopClass": "broad",
+    "boroughHint": "Brooklyn",
+    "maxPages": 2
+  },
+  {
+    "term": "healthy bowls Williamsburg Brooklyn NY",
+    "textQuery": "healthy bowls Williamsburg Brooklyn NY",
+    "category": "grain_bowl",
+    "slopClass": "broad",
+    "boroughHint": "Brooklyn",
+    "maxPages": 2
+  },
+  {
+    "term": "healthy bowls Downtown Brooklyn NY",
+    "textQuery": "healthy bowls Downtown Brooklyn NY",
+    "category": "grain_bowl",
+    "slopClass": "broad",
+    "boroughHint": "Brooklyn",
+    "maxPages": 2
+  },
+  {
+    "term": "healthy bowls Park Slope Brooklyn NY",
+    "textQuery": "healthy bowls Park Slope Brooklyn NY",
+    "category": "grain_bowl",
+    "slopClass": "broad",
+    "boroughHint": "Brooklyn",
+    "maxPages": 2
+  },
+  {
+    "term": "healthy bowls Brooklyn Heights NY",
+    "textQuery": "healthy bowls Brooklyn Heights NY",
+    "category": "grain_bowl",
+    "slopClass": "broad",
+    "boroughHint": "Brooklyn",
+    "maxPages": 2
+  },
+  {
+    "term": "healthy bowls DUMBO Brooklyn NY",
+    "textQuery": "healthy bowls DUMBO Brooklyn NY",
+    "category": "grain_bowl",
+    "slopClass": "broad",
+    "boroughHint": "Brooklyn",
+    "maxPages": 2
+  },
+  {
+    "term": "healthy bowls Greenpoint Brooklyn NY",
+    "textQuery": "healthy bowls Greenpoint Brooklyn NY",
+    "category": "grain_bowl",
+    "slopClass": "broad",
+    "boroughHint": "Brooklyn",
+    "maxPages": 2
+  },
+  {
+    "term": "healthy bowls Bushwick Brooklyn NY",
+    "textQuery": "healthy bowls Bushwick Brooklyn NY",
+    "category": "grain_bowl",
+    "slopClass": "broad",
+    "boroughHint": "Brooklyn",
+    "maxPages": 2
+  },
+  {
+    "term": "healthy bowls Midtown Manhattan NY",
+    "textQuery": "healthy bowls Midtown Manhattan NY",
+    "category": "grain_bowl",
+    "slopClass": "broad",
+    "boroughHint": "Manhattan",
+    "maxPages": 2
+  },
+  {
+    "term": "healthy bowls Financial District Manhattan NY",
+    "textQuery": "healthy bowls Financial District Manhattan NY",
+    "category": "grain_bowl",
+    "slopClass": "broad",
+    "boroughHint": "Manhattan",
+    "maxPages": 2
+  },
+  {
+    "term": "healthy bowls Flatiron Manhattan NY",
+    "textQuery": "healthy bowls Flatiron Manhattan NY",
+    "category": "grain_bowl",
+    "slopClass": "broad",
+    "boroughHint": "Manhattan",
+    "maxPages": 2
+  },
+  {
+    "term": "healthy bowls Soho Manhattan NY",
+    "textQuery": "healthy bowls Soho Manhattan NY",
+    "category": "grain_bowl",
+    "slopClass": "broad",
+    "boroughHint": "Manhattan",
+    "maxPages": 2
+  },
+  {
+    "term": "healthy bowls Upper West Side Manhattan NY",
+    "textQuery": "healthy bowls Upper West Side Manhattan NY",
+    "category": "grain_bowl",
+    "slopClass": "broad",
+    "boroughHint": "Manhattan",
+    "maxPages": 2
+  },
+  {
+    "term": "healthy bowls Upper East Side Manhattan NY",
+    "textQuery": "healthy bowls Upper East Side Manhattan NY",
+    "category": "grain_bowl",
+    "slopClass": "broad",
+    "boroughHint": "Manhattan",
+    "maxPages": 2
+  },
+  {
+    "term": "healthy bowls Lower East Side Manhattan NY",
+    "textQuery": "healthy bowls Lower East Side Manhattan NY",
+    "category": "grain_bowl",
+    "slopClass": "broad",
+    "boroughHint": "Manhattan",
+    "maxPages": 2
+  },
+  {
+    "term": "hot food deli Midtown Manhattan NY",
+    "textQuery": "hot food deli Midtown Manhattan NY",
+    "category": "hot_bar",
+    "slopClass": "broad",
+    "boroughHint": "Manhattan",
+    "maxPages": 2
+  },
+  {
+    "term": "hot food deli Financial District Manhattan NY",
+    "textQuery": "hot food deli Financial District Manhattan NY",
+    "category": "hot_bar",
+    "slopClass": "broad",
+    "boroughHint": "Manhattan",
+    "maxPages": 2
+  },
+  {
+    "term": "hot food deli Williamsburg Brooklyn NY",
+    "textQuery": "hot food deli Williamsburg Brooklyn NY",
+    "category": "hot_bar",
+    "slopClass": "broad",
+    "boroughHint": "Brooklyn",
+    "maxPages": 2
+  },
+  {
+    "term": "hot food deli Downtown Brooklyn NY",
+    "textQuery": "hot food deli Downtown Brooklyn NY",
+    "category": "hot_bar",
+    "slopClass": "broad",
+    "boroughHint": "Brooklyn",
+    "maxPages": 2
+  },
+  {
+    "term": "halal cart Midtown Manhattan NY",
+    "textQuery": "halal cart Midtown Manhattan NY",
+    "category": "halal_over_rice",
+    "slopClass": "broad",
+    "boroughHint": "Manhattan",
+    "maxPages": 2
+  },
+  {
+    "term": "halal cart Financial District Manhattan NY",
+    "textQuery": "halal cart Financial District Manhattan NY",
+    "category": "halal_over_rice",
+    "slopClass": "broad",
+    "boroughHint": "Manhattan",
+    "maxPages": 2
+  },
+  {
+    "term": "halal cart Downtown Brooklyn NY",
+    "textQuery": "halal cart Downtown Brooklyn NY",
+    "category": "halal_over_rice",
+    "slopClass": "broad",
+    "boroughHint": "Brooklyn",
+    "maxPages": 2
+  },
+  {
+    "term": "poke bowl Williamsburg Brooklyn NY",
+    "textQuery": "poke bowl Williamsburg Brooklyn NY",
+    "category": "poke_bowl",
+    "slopClass": "broad",
+    "boroughHint": "Brooklyn",
+    "maxPages": 2
+  },
+  {
+    "term": "poke bowl Midtown Manhattan NY",
+    "textQuery": "poke bowl Midtown Manhattan NY",
+    "category": "poke_bowl",
+    "slopClass": "broad",
+    "boroughHint": "Manhattan",
+    "maxPages": 2
+  },
+  {
+    "term": "poke bowl Financial District Manhattan NY",
+    "textQuery": "poke bowl Financial District Manhattan NY",
+    "category": "poke_bowl",
+    "slopClass": "broad",
+    "boroughHint": "Manhattan",
+    "maxPages": 2
+  }
+]
